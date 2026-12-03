@@ -1,6 +1,7 @@
 <h1 align="center">Edouard CLAUDE</h1>
 <h3 align="center">CTO • AI Deployment Strategist • Agent & harness engineer</h3>
 <p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
+<p align="center"><a href="https://edouard-claude.github.io/">Atelier ouvert · Interactive portfolio</a></p>
 
 
 I help businesses turn AI from proof-of-concept into production reality.
