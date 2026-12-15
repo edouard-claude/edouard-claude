@@ -55,7 +55,7 @@ I help businesses turn AI from proof-of-concept into production reality.
 
 ### Current roles
 
-- **Freelance AI consultant** @ [Squirrel](https://www.squirrel.fr): the agency I ran as CTO, now part of AppsPanel (Lyon)
+- **Freelance CTO** @ [Squirrel](https://www.squirrel.fr): digital agency I sold to AppsPanel (Lyon)
 - **Co-founder** @ [Fidelatoo](https://fidelatoo.fr): loyalty SaaS, 160k+ monthly users, 6k+ merchants
 
 ### Philosophy

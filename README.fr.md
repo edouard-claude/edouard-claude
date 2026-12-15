@@ -54,7 +54,7 @@ J'aide les entreprises à faire passer l'IA de la preuve de concept à la produc
 
 ### Rôles actuels
 
-- **Consultant IA freelance** @ [Squirrel](https://www.squirrel.fr) : l'agence que j'ai dirigée comme CTO, aujourd'hui chez AppsPanel (Lyon)
+- **CTO freelance** @ [Squirrel](https://www.squirrel.fr) : agence digitale que j'ai vendue à AppsPanel (Lyon)
 - **Cofondateur** @ [Fidelatoo](https://fidelatoo.fr) : SaaS de fidélité, 160k+ utilisateurs par mois, 6k+ commerçants
 
 ### Philosophie
