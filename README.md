@@ -17,7 +17,9 @@ I help businesses turn AI from proof-of-concept into production reality.
 ### A few proofs
 
 - **[snip](https://github.com/edouard-claude/snip)**: CLI proxy that cuts LLM token usage by 60–90 % for Claude Code, Cursor, Copilot and Gemini (450+ ★)
-- **[ironloop](https://github.com/edouard-claude/ironloop)** and **[longe](https://github.com/edouard-claude/longe)**: verification-first and self-improving agent harnesses
+- **[oreillette](https://github.com/edouard-claude/oreillette)**: an earpiece for video calls; it transcribes on your Mac, and your AI assistant slips you a line while the call is still on
+- **[codetospec](https://github.com/edouard-claude/codetospec)**: turns a legacy codebase into a checked map of its business rules, before anyone rewrites it
+- **Agent runtimes and harnesses**, in Rust: **[tenon](https://github.com/edouard-claude/tenon)** (resumable runs, approvals on record), **[longe](https://github.com/edouard-claude/longe)** (self-improving), **[penelope](https://github.com/edouard-claude/penelope)** (a personal agent on a headless Mac); and **[ironloop](https://github.com/edouard-claude/ironloop)**, a verification method for AI-written code
 - **15+ MCP servers** built in Rust and Go, 13 of them open source (list below), the others private, for clients and products
 - **Autonomous agents running daily for business owners**: email, calendar, ERP, WhatsApp leads, briefings
 

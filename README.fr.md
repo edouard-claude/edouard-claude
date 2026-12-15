@@ -16,7 +16,9 @@ J'aide les entreprises à faire passer l'IA de la preuve de concept à la produc
 ### Quelques preuves
 
 - **[snip](https://github.com/edouard-claude/snip)** : proxy CLI qui réduit de 60 à 90 % la consommation de tokens de Claude Code, Cursor, Copilot et Gemini (450+ ★)
-- **[ironloop](https://github.com/edouard-claude/ironloop)** et **[longe](https://github.com/edouard-claude/longe)** : harnais d'agents, l'un centré sur la vérification, l'autre auto-améliorant
+- **[oreillette](https://github.com/edouard-claude/oreillette)** : une oreillette pour les visios ; elle transcrit sur votre Mac, et votre assistant IA vous souffle une phrase pendant l'appel
+- **[codetospec](https://github.com/edouard-claude/codetospec)** : transforme un vieux code en carte vérifiée de ses règles métier, avant de le réécrire
+- **Runtimes et harnais d'agents**, en Rust : **[tenon](https://github.com/edouard-claude/tenon)** (exécutions reprenables, validations tracées), **[longe](https://github.com/edouard-claude/longe)** (auto-améliorant), **[penelope](https://github.com/edouard-claude/penelope)** (agent personnel sur un Mac sans écran) ; et **[ironloop](https://github.com/edouard-claude/ironloop)**, une méthode pour vérifier le code écrit par IA
 - **Plus de 15 serveurs MCP** développés en Rust et en Go, dont 13 open source (liste ci-dessous), les autres privés, pour des clients et des produits
 - **Des agents autonomes au quotidien chez des chefs d'entreprise** : mails, agenda, ERP, leads WhatsApp, briefings
 
