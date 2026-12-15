@@ -55,9 +55,8 @@ I help businesses turn AI from proof-of-concept into production reality.
 
 ### Current roles
 
-- **CTO & Partner** @ [Squirrel](https://www.squirrel.fr): digital agency, 150+ complex projects delivered
+- **Freelance AI consultant** @ [Squirrel](https://www.squirrel.fr): the agency I ran as CTO, now part of AppsPanel (Lyon)
 - **Co-founder** @ [Fidelatoo](https://fidelatoo.fr): loyalty SaaS, 160k+ monthly users, 6k+ merchants
-- **Partner** @ [Noula](https://nou-la.com): mobility platform over WhatsApp
 
 ### Philosophy
 
