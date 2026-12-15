@@ -20,6 +20,15 @@ J'aide les entreprises à faire passer l'IA de la preuve de concept à la produc
 - **Plus de 12 serveurs MCP** en production (Meta, LinkedIn, Redmine, ERP métier…), dont plusieurs distants, multi-tenant, en OAuth 2.1
 - **Des agents autonomes au quotidien chez des chefs d'entreprise** : mails, agenda, ERP, leads WhatsApp, briefings
 
+### Formation Anthropic
+
+**15 badges de formation Claude Academy** (2026), chacun lié à sa page publique de vérification
+
+- **Développer avec Claude** : [Building with the Claude API](https://academy.claude.com/verify/80034a6854fcbe9262123d8062d16787), [Claude Platform 101](https://academy.claude.com/verify/7a18c6d0234271acaeb911fb5541c203), [Introduction to Model Context Protocol](https://academy.claude.com/verify/e45de3785e44d10fa7421ec307928540), [Model Context Protocol: Advanced Topics](https://academy.claude.com/verify/9ba748a9628515c1f73927204173c72a)
+- **Agents et Claude Code** : [Claude Code 101](https://academy.claude.com/verify/0cecc5be69953b5b12522987b05ecbc6), [Claude Code in Action](https://academy.claude.com/verify/264c241676bcb10d1393a39b887a62bd), [Introduction to agent skills](https://academy.claude.com/verify/91d4d41d9cc3ed1bc06e5086d5341280), [Introduction to subagents](https://academy.claude.com/verify/db6c5cc8724cf1b30203ec2e8c1be781)
+- **Claude au travail** : [Claude 101](https://academy.claude.com/verify/ff7c70e0a97e4c0e918dc041bd7cd204), [Introduction to Claude Cowork](https://academy.claude.com/verify/39fb8d9da7dcdfea4f1818289808c326)
+- **AI Fluency** : [Framework & Foundations](https://academy.claude.com/verify/c96d54819e49326f7f27ff67e351b315), [AI Capabilities and Limitations](https://academy.claude.com/verify/232330e2bf95be6ab3f488048574b084), [for Builders](https://academy.claude.com/verify/fedf9f0a103b4c5341eb3606649c6290), [for Small Businesses](https://academy.claude.com/verify/dc9870adf1379cd35daa983486ad4ee8), [for Educators](https://academy.claude.com/verify/80393d0a54c9aa886f98738ad07ba21d)
+
 ### Parcours
 
 | Année | Projets | Architecture | Patterns et enjeux |
