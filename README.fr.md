@@ -17,8 +17,16 @@ J'aide les entreprises à faire passer l'IA de la preuve de concept à la produc
 
 - **[snip](https://github.com/edouard-claude/snip)** : proxy CLI qui réduit de 60 à 90 % la consommation de tokens de Claude Code, Cursor, Copilot et Gemini (450+ ★)
 - **[ironloop](https://github.com/edouard-claude/ironloop)** et **[longe](https://github.com/edouard-claude/longe)** : harnais d'agents, l'un centré sur la vérification, l'autre auto-améliorant
-- **Plus de 12 serveurs MCP** en production (Meta, LinkedIn, Redmine, ERP métier…), dont plusieurs distants, multi-tenant, en OAuth 2.1
+- **Plus de 15 serveurs MCP** développés en Rust et en Go, dont 13 open source (liste ci-dessous), les autres privés, pour des clients et des produits
 - **Des agents autonomes au quotidien chez des chefs d'entreprise** : mails, agenda, ERP, leads WhatsApp, briefings
+
+### Serveurs MCP
+
+- **Messagerie et réseaux sociaux** : [whatsapp-mcp](https://github.com/edouard-claude/whatsapp-mcp) (39 outils, multi-compte), [mailbridge-mcp](https://github.com/edouard-claude/mailbridge-mcp) (IMAP / SMTP), [mcp-withallo](https://github.com/edouard-claude/mcp-withallo) (appels et transcriptions), [meta-mcp](https://github.com/edouard-claude/meta-mcp) et [linkedin-mcp](https://github.com/edouard-claude/linkedin-mcp) (distants, multi-tenant, OAuth 2.1)
+- **Facturation et paiements** : [henrri-mcp](https://github.com/edouard-claude/henrri-mcp) (devis, factures, avoirs), [helloasso-mcp](https://github.com/edouard-claude/helloasso-mcp) (adhésions, billetterie, dons)
+- **Projets et temps passé** : [redmine-mcp](https://github.com/edouard-claude/redmine-mcp), [gryzzly-mcp](https://github.com/edouard-claude/gryzzly-mcp), [timeperformance-mcp](https://github.com/edouard-claude/timeperformance-mcp)
+- **Éducation** : [ent1-mcp](https://github.com/edouard-claude/ent1-mcp) (espace numérique de travail ENT ONE)
+- **Briques de base** : [mcp-graphql](https://github.com/edouard-claude/mcp-graphql) (toute API GraphQL), [mcp-oauth](https://github.com/edouard-claude/mcp-oauth) (socle de serveur OAuth 2.1)
 
 ### Formation Anthropic
 

@@ -18,8 +18,16 @@ I help businesses turn AI from proof-of-concept into production reality.
 
 - **[snip](https://github.com/edouard-claude/snip)**: CLI proxy that cuts LLM token usage by 60–90 % for Claude Code, Cursor, Copilot and Gemini (450+ ★)
 - **[ironloop](https://github.com/edouard-claude/ironloop)** and **[longe](https://github.com/edouard-claude/longe)**: verification-first and self-improving agent harnesses
-- **12+ MCP servers** in production (Meta, LinkedIn, Redmine, business ERPs…), several of them remote, multi-tenant, OAuth 2.1
+- **15+ MCP servers** built in Rust and Go, 13 of them open source (list below), the others private, for clients and products
 - **Autonomous agents running daily for business owners**: email, calendar, ERP, WhatsApp leads, briefings
+
+### MCP servers
+
+- **Messaging & social**: [whatsapp-mcp](https://github.com/edouard-claude/whatsapp-mcp) (39 tools, multi-account), [mailbridge-mcp](https://github.com/edouard-claude/mailbridge-mcp) (IMAP / SMTP), [mcp-withallo](https://github.com/edouard-claude/mcp-withallo) (phone calls and transcripts), [meta-mcp](https://github.com/edouard-claude/meta-mcp) and [linkedin-mcp](https://github.com/edouard-claude/linkedin-mcp) (remote, multi-tenant, OAuth 2.1)
+- **Invoicing & payments**: [henrri-mcp](https://github.com/edouard-claude/henrri-mcp) (quotes, invoices, credit notes), [helloasso-mcp](https://github.com/edouard-claude/helloasso-mcp) (memberships, ticketing, donations)
+- **Projects & time tracking**: [redmine-mcp](https://github.com/edouard-claude/redmine-mcp), [gryzzly-mcp](https://github.com/edouard-claude/gryzzly-mcp), [timeperformance-mcp](https://github.com/edouard-claude/timeperformance-mcp)
+- **Education**: [ent1-mcp](https://github.com/edouard-claude/ent1-mcp) (French school portal ENT ONE)
+- **Building blocks**: [mcp-graphql](https://github.com/edouard-claude/mcp-graphql) (any GraphQL API), [mcp-oauth](https://github.com/edouard-claude/mcp-oauth) (OAuth 2.1 server boilerplate)
 
 ### Anthropic training
 
