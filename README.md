@@ -1,29 +1,43 @@
-<h1 align="center">Edouard CLAUDE</h1>
-<h3 align="center">CTO • AI Deployment Strategist • Agent & harness engineer</h3>
-<p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
+# Edouard Claude
 
+**CTO · AI Deployment Strategist · Agent & Harness Engineer**
 
-I help businesses turn AI from proof-of-concept into production reality.
+**English** · [Français](README.fr.md)
 
-**15+ years** shipping software, from PHP monoliths to autonomous agents. Over the last four years I moved my whole practice to **AI-driven development**: I design, verify and ship with agents, and I build the harnesses, MCP servers and tooling that make them reliable in real businesses.
+### I used to write software. Now I design the systems that write it.
 
-### What I do
+I’ve spent more than 15 years building software, products and companies.
 
-- **AI Strategy & Deployment**: taking teams from experimentation to production-grade agents
-- **Harness engineering**: context, memory, tools, budgets and verification around the model
-- **MCP integrations**: connecting agents to the business tools companies actually use
-- **Hands-on engineering**: Rust, Go, PostgreSQL, NATS, GraphQL
+Today, I build autonomous agents, the environments they run in and the checks that let me trust their work.
 
-### A few proofs
+Mostly Rust. Sometimes Go. Always asking, “Can this be simpler?”
 
-- **[snip](https://github.com/edouard-claude/snip)**: CLI proxy that cuts LLM token usage by 60–90 % for Claude Code, Cursor, Copilot and Gemini (450+ ★)
-- **[oreillette](https://github.com/edouard-claude/oreillette)**: an earpiece for video calls; it transcribes on your Mac, and your AI assistant slips you a line while the call is still on
-- **[codetospec](https://github.com/edouard-claude/codetospec)**: turns a legacy codebase into a checked map of its business rules, before anyone rewrites it
-- **Agent runtimes and harnesses**, in Rust: **[tenon](https://github.com/edouard-claude/tenon)** (resumable runs, approvals on record), **[longe](https://github.com/edouard-claude/longe)** (self-improving), **[penelope](https://github.com/edouard-claude/penelope)** (a personal agent on a headless Mac); and **[ironloop](https://github.com/edouard-claude/ironloop)**, a verification method for AI-written code
-- **15+ MCP servers** built in Rust and Go, 13 of them open source (list below), the others private, for clients and products
-- **Autonomous agents running daily for business owners**: email, calendar, ERP, WhatsApp leads, briefings
+## Questions I’m working on
 
-### MCP servers
+- **Autonomy** — Which decisions can I delegate to an agent, and which should I keep?
+- **Verification** — How can I check that software meets its requirements without rereading every line of code?
+- **Memory** — How do I keep an agent from making the same mistake twice?
+- **Orchestration** — How can several agents work on the same project without stepping on each other’s toes?
+- **Efficiency** — How can I get the same result with fewer tokens and less compute?
+
+## What I build
+
+| Project | Description | Language |
+|---|---|---|
+| [Tenon](https://github.com/edouard-claude/tenon) | Local agent runtime that lets you resume interrupted tasks and review past approvals. | Rust |
+| [Longe](https://github.com/edouard-claude/longe) | Agent harness that uses the results of past runs to improve future ones. | Rust |
+| [Ironloop](https://github.com/edouard-claude/ironloop) | A method for verifying Rust code written by agents. | Rust |
+| [SNIP](https://github.com/edouard-claude/snip) | CLI proxy that filters terminal output to cut the tokens sent to a model by 60–90%. | Go |
+| [CodeToSpec](https://github.com/edouard-claude/codetospec) | Extracts business rules from legacy software and links them to the code for review before a rewrite. | Go |
+| [Oreillette](https://github.com/edouard-claude/oreillette) | Transcribes video calls locally on your Mac and suggests replies while you’re still on the call. | Rust, Swift |
+| [Pénélope](https://github.com/edouard-claude/penelope) | Autonomous personal agent that runs on a headless Mac. | Rust |
+
+## Connecting agents to everyday tools
+
+I’ve built more than 15 MCP servers in Rust and Go to connect agents to the tools people use every day, from messaging to invoicing.
+
+<details>
+<summary>Explore the 13 open-source MCP servers</summary>
 
 - **Messaging & social**: [whatsapp-mcp](https://github.com/edouard-claude/whatsapp-mcp) (39 tools, multi-account), [mailbridge-mcp](https://github.com/edouard-claude/mailbridge-mcp) (IMAP / SMTP), [mcp-withallo](https://github.com/edouard-claude/mcp-withallo) (phone calls and transcripts), [meta-mcp](https://github.com/edouard-claude/meta-mcp) and [linkedin-mcp](https://github.com/edouard-claude/linkedin-mcp) (remote, multi-tenant, OAuth 2.1)
 - **Invoicing & payments**: [henrri-mcp](https://github.com/edouard-claude/henrri-mcp) (quotes, invoices, credit notes), [helloasso-mcp](https://github.com/edouard-claude/helloasso-mcp) (memberships, ticketing, donations)
@@ -31,40 +45,41 @@ I help businesses turn AI from proof-of-concept into production reality.
 - **Education**: [ent1-mcp](https://github.com/edouard-claude/ent1-mcp) (French school portal ENT ONE)
 - **Building blocks**: [mcp-graphql](https://github.com/edouard-claude/mcp-graphql) (any GraphQL API), [mcp-oauth](https://github.com/edouard-claude/mcp-oauth) (OAuth 2.1 server boilerplate)
 
-### Anthropic training
+</details>
 
-**15 Claude Academy completion badges** (2026), each linked to its public verification page
+## How I got here
 
-- **Build**: [Building with the Claude API](https://academy.claude.com/verify/80034a6854fcbe9262123d8062d16787), [Claude Platform 101](https://academy.claude.com/verify/7a18c6d0234271acaeb911fb5541c203), [Introduction to Model Context Protocol](https://academy.claude.com/verify/e45de3785e44d10fa7421ec307928540), [Model Context Protocol: Advanced Topics](https://academy.claude.com/verify/9ba748a9628515c1f73927204173c72a)
-- **Agents & Claude Code**: [Claude Code 101](https://academy.claude.com/verify/0cecc5be69953b5b12522987b05ecbc6), [Claude Code in Action](https://academy.claude.com/verify/264c241676bcb10d1393a39b887a62bd), [Introduction to agent skills](https://academy.claude.com/verify/91d4d41d9cc3ed1bc06e5086d5341280), [Introduction to subagents](https://academy.claude.com/verify/db6c5cc8724cf1b30203ec2e8c1be781)
-- **Claude at work**: [Claude 101](https://academy.claude.com/verify/ff7c70e0a97e4c0e918dc041bd7cd204), [Introduction to Claude Cowork](https://academy.claude.com/verify/39fb8d9da7dcdfea4f1818289808c326)
-- **AI Fluency**: [Framework & Foundations](https://academy.claude.com/verify/c96d54819e49326f7f27ff67e351b315), [AI Capabilities and Limitations](https://academy.claude.com/verify/232330e2bf95be6ab3f488048574b084), [for Builders](https://academy.claude.com/verify/fedf9f0a103b4c5341eb3606649c6290), [for Small Businesses](https://academy.claude.com/verify/dc9870adf1379cd35daa983486ad4ee8), [for Educators](https://academy.claude.com/verify/80393d0a54c9aa886f98738ad07ba21d)
+I’ve always looked for ways to automate parts of my own job. The tools have changed. The habit has stuck.
 
-### Timeline
+| Period | What I was building | What I was automating |
+|---|---|---|
+| 2010s | PHP and MySQL web applications | Repetitive tasks |
+| 2018 | Mobile app backends | API scaffolding |
+| 2019 | Madara, an agency I co-founded | Code generation |
+| 2020 | Business applications in Go | CRUD operations and project scaffolding |
+| 2021 | 100+ client projects at Squirrel Lab | Delivery pipelines |
+| 2022 | Fidelatoo, a multi-tenant SaaS product | Business processes |
+| 2023 | My first LLM features in production | Information processing |
+| 2024 | Multi-agent systems | Entire workflows |
+| 2025 | MCP servers and business agents | Interactions between applications |
+| 2026 | Agent harnesses and runtimes in Rust | Software development itself |
 
-| Year | Projects | Architecture | Patterns & focus |
-|---|---|---|---|
-| **2010s** | Web platforms, client projects | PHP / MySQL, LAMP monoliths | MVC, server-side rendering |
-| **2018** | Mobile app backends | REST APIs behind native apps | API design, versioning, push |
-| **2019** | Agency projects at scale (co-founded Madara) | PHP back ends, React front ends | Scaffolding and code generators to ship faster |
-| **2020** | Business apps, CRMs | Go services + React SPAs | CRUD generation, clean handlers/models/routes |
-| **2021** | 100+ client projects (Squirrel Lab) | Go APIs, GraphQL | Starter kits, reusable modules, delivery pipelines |
-| **2022** | SaaS at scale (Fidelatoo, 160k+ users) | Multi-tenant Go, PostgreSQL, NATS | Event-driven, real-time (SSE / WebSocket) |
-| **2023** | First LLM features in production | LLM APIs inside existing products | RAG, prompt design, streaming |
-| **2024** | AI agents | Tool-calling agents, agent graphs | Multi-agent orchestration, AI-driven dev workflows |
-| **2025** | Agents plugged into business systems | MCP servers, remote and multi-tenant | OAuth 2.1, token economics, spec-driven development |
-| **2026** | Harnesses and autonomous agents | Single-binary Rust agents, hardened VPS | Verification-first loops, persistent memory, budgets, session hygiene |
+## Companies
 
-### Current roles
+**[Squirrel](https://www.squirrel.fr) · Freelance CTO**  
+The digital agency I sold to AppsPanel in Lyon, France.
 
-- **Freelance CTO** @ [Squirrel](https://www.squirrel.fr): digital agency I sold to AppsPanel (Lyon)
-- **Co-founder** @ [Fidelatoo](https://fidelatoo.fr): loyalty SaaS, 160k+ monthly users, 6k+ merchants
+**[Fidelatoo](https://fidelatoo.fr) · Co-founder and CTO**  
+Mobile loyalty platform with 160,000+ monthly users and 6,000+ merchants.
 
-### Philosophy
+## What I believe
 
-Design with clarity. Deploy with speed. Verify everything.
+- Simplicity is an architectural decision.
+- Every dependency should earn its place.
+- An agent should be able to show how it verified its work.
+- Autonomy requires controls.
+- More compute is no substitute for thinking.
 
 ---
 
-📍 La Réunion, France <br/>
-📫 hi[at]edouard.cl
+Réunion Island, Indian Ocean · [Personal website](https://edouard-claude.github.io/) · [LinkedIn](https://www.linkedin.com/in/edouard-claude/)
